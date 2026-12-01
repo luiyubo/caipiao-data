@@ -1,5 +1,5 @@
 window.caipiaoData = {
-  "updateTime": "2026-12-01 04:21:32",
+  "updateTime": "2026-12-01 04:51:23",
   "ssq": [
     {
       "issue": "26128",
