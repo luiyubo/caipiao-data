@@ -1,5 +1,5 @@
 window.caipiaoData = {
-  "updateTime": "2026-12-25 19:59:33",
+  "updateTime": "2026-12-26 18:34:01",
   "ssq": [
     {
       "issue": "26139",
@@ -123,20 +123,6 @@ window.caipiaoData = {
     }
   ],
   "dlt": [
-    {
-      "issue": "26138",
-      "front": [
-        5,
-        6,
-        8,
-        17,
-        19
-      ],
-      "back": [
-        6,
-        8
-      ]
-    },
     {
       "issue": "26139",
       "front": [
@@ -262,9 +248,31 @@ window.caipiaoData = {
         5,
         12
       ]
+    },
+    {
+      "issue": "26148",
+      "front": [
+        4,
+        10,
+        23,
+        28,
+        33
+      ],
+      "back": [
+        4,
+        9
+      ]
     }
   ],
   "d3": [
+    {
+      "issue": "2026346",
+      "digits": [
+        8,
+        2,
+        4
+      ]
+    },
     {
       "issue": "2026345",
       "digits": [
@@ -336,17 +344,17 @@ window.caipiaoData = {
         6,
         6
       ]
-    },
-    {
-      "issue": "2026336",
-      "digits": [
-        0,
-        1,
-        7
-      ]
     }
   ],
   "p3": [
+    {
+      "issue": "26346",
+      "digits": [
+        2,
+        5,
+        8
+      ]
+    },
     {
       "issue": "26345",
       "digits": [
@@ -418,17 +426,19 @@ window.caipiaoData = {
         4,
         8
       ]
-    },
-    {
-      "issue": "26336",
-      "digits": [
-        8,
-        2,
-        0
-      ]
     }
   ],
   "p5": [
+    {
+      "issue": "26346",
+      "digits": [
+        2,
+        6,
+        3,
+        4,
+        6
+      ]
+    },
     {
       "issue": "26345",
       "digits": [
@@ -517,16 +527,6 @@ window.caipiaoData = {
         3,
         3,
         7
-      ]
-    },
-    {
-      "issue": "26336",
-      "digits": [
-        2,
-        6,
-        3,
-        3,
-        6
       ]
     }
   ]
